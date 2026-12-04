@@ -1,0 +1,35 @@
+### 1. GET 테스트 - HTTP_CLIENT
+GET http://localhost:8080/api/lab/get?type=HTTP_CLIENT&postId=1
+Accept: application/json
+
+### 2. GET 테스트 - REST_CLIENT
+GET http://localhost:8080/api/lab/get?type=REST_CLIENT&postId=2
+Accept: application/json
+
+### 3. GET 테스트 - WEB_CLIENT
+GET http://localhost:8080/api/lab/get?type=WEB_CLIENT&postId=3
+Accept: application/json
+
+### 4. GET 테스트 - OPEN_FEIGN
+GET http://localhost:8080/api/lab/get?type=OPEN_FEIGN&postId=4
+Accept: application/json
+
+### 5. POST 테스트 - REST_CLIENT
+POST http://localhost:8080/api/lab/post?type=REST_CLIENT
+Content-Type: application/json
+
+{
+  "title": "RestClient 테스트",
+  "body": "POST 요청 본문입니다.",
+  "userId": 1
+}
+
+### 6. POST 테스트 - OPEN_FEIGN
+POST http://localhost:8080/api/lab/post?type=OPEN_FEIGN
+Content-Type: application/json
+
+{
+  "title": "OpenFeign 테스트",
+  "body": "선언형 클라이언트 POST 테스트",
+  "userId": 1
+}

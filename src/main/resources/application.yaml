@@ -1,0 +1,10 @@
+server:
+  port: 8080
+
+external:
+  api:
+    base-url: https://jsonplaceholder.typicode.com
+
+logging:
+  level:
+    com.example.apiclientlab.feign.JsonPlaceholderFeignClient: DEBUG
